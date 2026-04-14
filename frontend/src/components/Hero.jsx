@@ -1,10 +1,10 @@
 import React from 'react';
-import { ArrowRight, MapPin, ExternalLink } from 'lucide-react';
+import { ArrowRight, MapPin, ExternalLink, Download } from 'lucide-react';
 import { Button } from './ui/button';
 import { portfolioData } from '../data/mock';
 
 const Hero = () => {
-  const { personal, summary } = portfolioData;
+  const { personal, summary, resumePdfUrl } = portfolioData;
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
@@ -65,6 +65,17 @@ const Hero = () => {
             >
               Get in Touch
               <ArrowRight className="ml-2" size={20} />
+            </Button>
+            <Button
+              asChild
+              variant="outline"
+              size="lg"
+              className="border-2 border-slate-300 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 px-8 py-6 text-lg font-medium rounded-xl transition-all"
+            >
+              <a href={resumePdfUrl} download="Hemant_Kaushik_Resume.pdf">
+                <Download className="mr-2" size={20} />
+                Download Resume
+              </a>
             </Button>
             <Button
               onClick={() => scrollToSection('projects')}

@@ -207,5 +207,70 @@ export const portfolioData = {
     field: "Computer Science & Engineering",
     institution: "GITM, Gurugram",
     year: "2008 – 2012"
-  }
+  },
+  
+  resumePdfUrl: "https://customer-assets.emergentagent.com/job_61572969-82ea-47df-be99-e5dd8a244eda/artifacts/trg1mlui_Hemant%20Kaushik%20Resume.pdf",
+  
+  testimonials: [
+    {
+      id: 1,
+      name: "Bharat Meda",
+      title: "Architecting AI-Native Platforms & Agentic Workflows",
+      company: "UpKeep",
+      relationship: "Managed Hemant directly",
+      date: "July 2025",
+      text: "Over the past year, I have had the privilege of collaborating closely with Hemant (HK) at UpKeep. During this time, he has made a significant contribution to multiple scrum teams, including Preventive Maintenance and the core platform. His impact has been evident in areas such as search improvements and overall platform stability. HK possesses an infectious energy that enlivens the team, constantly generating thoughtful ideas and creative problem-solving approaches.",
+      featured: true
+    },
+    {
+      id: 2,
+      name: "Randy Wressell",
+      title: "Principal Software Engineer",
+      company: "UpKeep",
+      relationship: "Senior colleague",
+      date: "July 2025",
+      text: "I had the pleasure of working with Hemant for several years, and he's one of those rare engineers who brings both deep technical expertise and a calm, collaborative energy to everything he does. Hemant has a knack for solving tough problems without making them feel overwhelming. Whether it was debugging a tricky issue in production, designing a new system from scratch, or helping teammates work through challenges, he always approached the work with thoughtfulness and a steady hand.",
+      featured: true
+    },
+    {
+      id: 3,
+      name: "Marcelo Adamatti",
+      title: "Staff Software Engineer | Tech Lead | IT Architect",
+      company: "UpKeep",
+      relationship: "Team member",
+      date: "June 2025",
+      text: "It was a pleasure working with HK on various challenging bugs, where he consistently showcased his skills as an exceptional software engineer. Beyond his technical prowess, HK stands out as a natural leader within our team, fostering collaboration and inspiring others through his proactive approach. His passion for AI is truly remarkable—he actively studies the latest advancements and shares his knowledge, enriching our team's perspective.",
+      featured: true
+    },
+    {
+      id: 4,
+      name: "nikhil dhiman",
+      title: "Engineering Leader | OLXAUTOS",
+      company: "OLX",
+      relationship: "Managed Hemant directly",
+      date: "November 2024",
+      text: "I had the pleasure of managing Hemant during his time as a Senior Engineer (SE3) at OLX, and I was consistently impressed with his technical expertise, leadership skills, and proactive attitude. Hemant demonstrated exceptional problem-solving abilities and consistently delivered high-quality solutions to complex challenges. What sets Hemant apart is his ability to not only contribute individually but also mentor and guide his team effectively.",
+      featured: false
+    },
+    {
+      id: 5,
+      name: "Kapil Gupta",
+      title: "Engineering Leadership | Building GenAI products",
+      company: "Previous Company",
+      relationship: "Managed Hemant directly",
+      date: "April 2019",
+      text: "Great team player and a passionate individual – qualities that describe Hemant. He is always ready to walk the extra mile in order to get the job done. He is very strong on technical side and equally good with his leadership skills. It was great working with him.",
+      featured: false
+    },
+    {
+      id: 6,
+      name: "Rajeev Kumar",
+      title: "Technology Lead | Drupal | Web Developer",
+      company: "Previous Company",
+      relationship: "Senior colleague",
+      date: "November 2018",
+      text: "Hemant Kaushik is wonderful to work with, and has tremendous interest in technologies. He works towards giving his maximal. He is an energetic and broad-minded Developer! Dedicated and goal oriented strategist that cannot be overestimated. He definitely shines in a hectic environment.",
+      featured: false
+    }
+  ]
 };

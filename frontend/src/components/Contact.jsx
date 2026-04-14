@@ -1,11 +1,11 @@
 import React from 'react';
-import { Mail, Phone, Linkedin, MapPin, ExternalLink } from 'lucide-react';
+import { Mail, Phone, Linkedin, MapPin, ExternalLink, Download } from 'lucide-react';
 import { Card, CardContent } from './ui/card';
 import { Button } from './ui/button';
 import { portfolioData } from '../data/mock';
 
 const Contact = () => {
-  const { personal } = portfolioData;
+  const { personal, resumePdfUrl } = portfolioData;
 
   const contactMethods = [
     {
@@ -118,6 +118,17 @@ const Contact = () => {
                 <a href={`mailto:${personal.email}`}>
                   <Mail className="mr-2" size={20} />
                   Send Email
+                </a>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-2 border-white text-white hover:bg-white/10 px-8 py-6 text-lg font-medium rounded-xl"
+              >
+                <a href={resumePdfUrl} download="Hemant_Kaushik_Resume.pdf">
+                  <Download className="mr-2" size={20} />
+                  Download Resume
                 </a>
               </Button>
               <Button
